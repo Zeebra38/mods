@@ -24,7 +24,7 @@ BepInEx/plugins/CanEmAllInfiniteAmmo/CanEmAllInfiniteAmmo.dll
 After the first launch, edit this file with the game closed:
 
 ```text
-BepInEx/config/dario.canemall.infiniteammo.cfg
+BepInEx/config/zeebra38.canemall.infiniteammo.cfg
 ```
 
 - `InfinitePlayerAmmo = true` keeps player weapon ammunition and fuel full.

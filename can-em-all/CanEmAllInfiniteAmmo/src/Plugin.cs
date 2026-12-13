@@ -9,7 +9,7 @@ namespace CanEmAllInfiniteAmmo;
 [BepInProcess("Can 'Em All.exe")]
 public sealed class Plugin : BasePlugin
 {
-    public const string PluginGuid = "dario.canemall.infiniteammo";
+    public const string PluginGuid = "zeebra38.canemall.infiniteammo";
     public const string PluginName = "Can 'Em All Infinite Ammo";
     public const string PluginVersion = "0.1.2";
 
